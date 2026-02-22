@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+greenlet
+alembic
+pydantic-settings
+google-genai
+chromadb
+python-multipart
+httpx

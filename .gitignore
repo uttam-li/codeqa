@@ -1,0 +1,109 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+*.egg
+*.whl
+pip-wheel-metadata/
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment files / secrets
+.env
+.env.*
+.env.local
+.env.*.local
+
+# FastAPI / backend
+backend/__pycache__/
+backend/*.db
+backend/*.sqlite3
+backend/.venv/
+backend/.env
+
+# Migrations / DB
+alembic/versions/
+migrations/
+
+# Node / frontend (Vite)
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Temporary / backup
+*~
+*.swp
+*.lock
+.DS_Store
+
+# Docker / Compose
+# ignore local docker-compose overrides and generated envs
+docker-compose.override.yml
+docker-compose.*.local.yml
+
+# Common docker data volumes (example service folders)
+postgres_data/
+pgdata/
+
+# Docker build artifacts
+docker-compose.yml.override
+
+# Misc
+.pytest_cache/
+.mypy_cache/
+__pypackages__/
+coverage/
+coverage.*
